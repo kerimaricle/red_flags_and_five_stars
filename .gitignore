@@ -1,0 +1,19 @@
+# Large or regenerable data
+data/goodreads_*
+data/dark_reviews_clean.csv
+
+# R / RStudio / Quarto
+.Rproj.user/
+.Rhistory
+.RData
+*_files/
+.quarto/
+
+# Python / Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+__pycache__/
+
+# Generated HTML (rebuilt from the notebook and .qmd; keep the writeup)
+KM_RFFSproject_python.html
+KM_RFFSproject_r_script.html
